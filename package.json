@@ -1,0 +1,14 @@
+{
+  "name": "skipzora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^131.0.0",
+    "puppeteer-core": "^23.0.0",
+    "@vercel/kv": "^3.0.0"
+  }
+}
